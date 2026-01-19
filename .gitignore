@@ -1,2 +1,2 @@
-./src/household_power_consumption.txt
-./src/daily_features.csv
+*.txt
+*.csv
